@@ -1,0 +1,138 @@
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 25px 35px;
+  border-bottom: 1px solid #293650;
+}
+
+.header-title h2 {
+  font-size: 23px;
+  margin-bottom: 7px;
+}
+
+.header-title p {
+  color: #8490A8;
+  font-size: 13px;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-search {
+  width: 220px;
+  padding: 12px 15px;
+  border: 1px solid #35425D;
+  border-radius: 9px;
+  background: #1B2740;
+  color: white;
+  outline: none;
+}
+
+.header-search:focus {
+  border-color: #7047EB;
+}
+
+.notification {
+  background: #1B2740;
+  border: 1px solid #35425D;
+  color: white;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7047EB, #2879F5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.profile-info h4 {
+  font-size: 13px;
+}
+
+.profile-info span {
+  color: #8490A8;
+  font-size: 11px;
+}
+.theme-toggle {
+  background: #263650;
+  color: white;
+  border: 1px solid #35425D;
+  padding: 11px 14px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.theme-toggle:hover {
+  border-color: #7047EB;
+}
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #1B2740;
+  border: 1px solid #35425D;
+  border-radius: 9px;
+  padding: 0 13px;
+  color: #8490A8;
+}
+
+.search-box input {
+  width: 180px;
+  padding: 12px 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+}
+
+.notification {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.notification-dot {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 7px;
+  height: 7px;
+  background: #F15B78;
+  border-radius: 50%;
+}
+
+body[data-theme="light"] .search-box {
+  background: #F4F6FC;
+  border-color: #E2E7F0;
+}
+
+body[data-theme="light"] .search-box input {
+  color: #182238;
+}
+
+body[data-theme="light"] .search-box input::placeholder {
+  color: #8490A8;
+}

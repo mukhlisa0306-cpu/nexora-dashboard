@@ -1,0 +1,93 @@
+.stat-card {
+    background: #1B2740;
+    border: 1px solid #293650;
+    border-radius: 14px;
+    padding: 22px;
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    border-color: #7047EB;
+}
+
+.stat-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.stat-card-top p {
+    color: #AEBBD5;
+    font-size: 13px;
+}
+
+.stat-card-top span {
+    font-size: 22px;
+}
+
+.stat-card h2 {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.stat-change {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+}
+
+.stat-change span {
+    color: #42D6A4;
+}
+
+.stat-change p {
+    color: #8490A8;
+}
+
+.stat-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+}
+
+.stat-icon.purple {
+    color: #A78BFA;
+    background: #30245A;
+}
+
+.stat-icon.blue {
+    color: #60A5FA;
+    background: #1D3559;
+}
+
+.stat-icon.green {
+    color: #42D6A4;
+    background: #153C35;
+}
+
+.stat-icon.orange {
+    color: #F5AE61;
+    background: #49321F;
+}
+
+body[data-theme="light"] .stat-icon.purple {
+    background: #EEE8FF;
+}
+
+body[data-theme="light"] .stat-icon.blue {
+    background: #E4F0FF;
+}
+
+body[data-theme="light"] .stat-icon.green {
+    background: #E0F8EF;
+}
+
+body[data-theme="light"] .stat-icon.orange {
+    background: #FFF0DF;
+}

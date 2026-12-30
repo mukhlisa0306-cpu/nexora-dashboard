@@ -1,0 +1,108 @@
+
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  padding: 35px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  padding: 30px 35px;
+}
+@media (max-width: 768px) {
+  .dashboard {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    padding: 15px;
+  }
+
+  .sidebar-logo {
+    margin-bottom: 20px;
+  }
+
+  .sidebar-menu {
+    flex-direction: row;
+    overflow-x: auto;
+    gap: 8px;
+  }
+
+  .menu-item {
+    white-space: nowrap;
+  }
+
+  .main-content {
+    padding: 0;
+    width: 100%;
+  }
+
+  .header {
+    padding: 20px;
+    flex-wrap: wrap;
+  }
+
+  .header-actions {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 20px;
+  }
+
+  .chart-container {
+    margin: 0 20px 20px;
+  }
+
+  .customers-page,
+  .settings-page {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .header-search {
+    width: 100%;
+  }
+
+  .header-actions {
+    width: 100%;
+  }
+
+  .profile-info {
+    display: none;
+  }
+
+  .analytics-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .customers-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .table-top {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .table-top input {
+    width: 100%;
+  }
+}

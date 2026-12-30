@@ -1,0 +1,142 @@
+.analytics-page {
+    padding: 30px 35px;
+}
+
+.analytics-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.analytics-heading h2 {
+    font-size: 23px;
+    margin-bottom: 7px;
+}
+
+.analytics-heading p {
+    color: #8490A8;
+    font-size: 13px;
+}
+
+.analytics-heading select {
+    background: #1B2740;
+    color: white;
+    border: 1px solid #35425D;
+    padding: 11px 15px;
+    border-radius: 8px;
+}
+
+.analytics-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.analytics-stat {
+    background: #1B2740;
+    border: 1px solid #293650;
+    border-radius: 14px;
+    padding: 22px;
+}
+
+.analytics-stat-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.analytics-stat-top p {
+    color: #AEBBD5;
+    font-size: 13px;
+}
+
+.analytics-stat-top svg {
+    width: 21px;
+    color: #9B7CFF;
+}
+
+.analytics-stat h2 {
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.analytics-stat span {
+    color: #42D6A4;
+    font-size: 11px;
+}
+
+.analytics-charts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.analytics-chart-box {
+    background: #1B2740;
+    border: 1px solid #293650;
+    border-radius: 14px;
+    padding: 22px;
+    min-width: 0;
+}
+
+.analytics-chart-box h3 {
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+.analytics-chart-box p {
+    color: #8490A8;
+    font-size: 12px;
+}
+
+.analytics-chart {
+    width: 100%;
+    height: 280px;
+    margin-top: 20px;
+}
+
+body[data-theme="light"] .analytics-stat,
+body[data-theme="light"] .analytics-chart-box {
+    background: #FFFFFF;
+    border-color: #E2E7F0;
+}
+
+body[data-theme="light"] .analytics-heading select {
+    background: #F4F6FC;
+    color: #182238;
+    border-color: #E2E7F0;
+}
+
+body[data-theme="light"] .analytics-stat-top p,
+body[data-theme="light"] .analytics-chart-box p {
+    color: #68758D;
+}
+
+@media (max-width: 1000px) {
+    .analytics-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .analytics-charts {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .analytics-page {
+        padding: 20px;
+    }
+
+    .analytics-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .analytics-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+}

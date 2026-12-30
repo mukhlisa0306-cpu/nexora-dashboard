@@ -1,0 +1,99 @@
+.settings-page {
+  padding: 30px 35px;
+}
+
+.settings-heading {
+  margin-bottom: 25px;
+}
+
+.settings-heading h2 {
+  font-size: 23px;
+  margin-bottom: 7px;
+}
+
+.settings-heading p {
+  color: #8490A8;
+  font-size: 13px;
+}
+
+.settings-card {
+  background: #1B2740;
+  border: 1px solid #293650;
+  border-radius: 14px;
+  padding: 25px;
+  margin-bottom: 22px;
+}
+
+.settings-card h3 {
+  font-size: 17px;
+  margin-bottom: 25px;
+}
+
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.form-group label {
+  color: #AEBBD5;
+  font-size: 13px;
+}
+
+.form-group input {
+  background: #263650;
+  border: 1px solid #35425D;
+  border-radius: 8px;
+  padding: 13px;
+  color: white;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: #7047EB;
+}
+
+.save-settings {
+  background: linear-gradient(135deg, #7047EB, #2879F5);
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+.preference-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 17px 0;
+  border-top: 1px solid #293650;
+}
+
+.preference-item h4 {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.preference-item p {
+  color: #8490A8;
+  font-size: 12px;
+}
+
+.preference-item input {
+  width: 17px;
+  height: 17px;
+  accent-color: #7047EB;
+  cursor: pointer;
+}
+.saved-message {
+  color: #42D6A4;
+  font-size: 13px;
+}
